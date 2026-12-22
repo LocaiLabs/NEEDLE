@@ -1,5 +1,5 @@
-torch==2.12.1
-transformers==5.13.0
+torch==2.13.0
+transformers==5.25.0
 lm-eval[ifeval]==0.4.12
 safetensors
 accelerate
